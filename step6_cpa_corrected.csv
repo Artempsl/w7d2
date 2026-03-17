@@ -1,0 +1,11 @@
+metric,metric_label,group_a,group_b,mean_a,mean_b,difference,pct_diff,t_stat,p_value,cohens_d,effect_size,significant,pair,significant_bonferroni,p_value_fdr,significant_fdr
+CPA,Cost Per Acquisition ($),Display,Email,12508.034461,12495.3461,-12.688361,-0.1014,0.413,0.67959,-0.002923,negligible,False,Display vs Email,False,0.977466,False
+CPA,Cost Per Acquisition ($),Display,Influencer,12508.034461,12507.17033,-0.864131,-0.0069,0.0282,0.977466,-0.0002,negligible,False,Display vs Influencer,False,0.977466,False
+CPA,Cost Per Acquisition ($),Display,Search,12508.034461,12498.736459,-9.298002,-0.0743,0.3024,0.762341,-0.002136,negligible,False,Display vs Search,False,0.977466,False
+CPA,Cost Per Acquisition ($),Display,Social Media,12508.034461,12512.698094,4.663633,0.0373,-0.152,0.879156,0.001076,negligible,False,Display vs Social Media,False,0.977466,False
+CPA,Cost Per Acquisition ($),Email,Influencer,12495.3461,12507.17033,11.824231,0.0946,-0.3863,0.699299,0.002731,negligible,False,Email vs Influencer,False,0.977466,False
+CPA,Cost Per Acquisition ($),Email,Search,12495.3461,12498.736459,3.39036,0.0271,-0.1102,0.912247,0.000779,negligible,False,Email vs Search,False,0.977466,False
+CPA,Cost Per Acquisition ($),Email,Social Media,12495.3461,12512.698094,17.351994,0.1389,-0.5654,0.571827,0.004006,negligible,False,Email vs Social Media,False,0.977466,False
+CPA,Cost Per Acquisition ($),Influencer,Search,12507.17033,12498.736459,-8.433871,-0.0674,0.2753,0.783101,-0.001943,negligible,False,Influencer vs Search,False,0.977466,False
+CPA,Cost Per Acquisition ($),Influencer,Social Media,12507.17033,12512.698094,5.527763,0.0442,-0.1809,0.856481,0.001279,negligible,False,Influencer vs Social Media,False,0.977466,False
+CPA,Cost Per Acquisition ($),Search,Social Media,12498.736459,12512.698094,13.961634,0.1117,-0.4545,0.649458,0.003214,negligible,False,Search vs Social Media,False,0.977466,False

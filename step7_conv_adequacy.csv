@@ -1,0 +1,8 @@
+pair,diff_pp,power_at_90d,min_days_80pct,status
+Influencer vs Social Media,0.0283,0.4035,241,insufficient
+Influencer vs Search,0.0298,0.439,217,insufficient
+Influencer vs Display,0.0316,0.4823,193,insufficient
+Influencer vs Email,0.0594,0.9499,55,sufficient
+Social Media vs Email,0.0311,0.4715,199,insufficient
+Search vs Email,0.0296,0.4355,219,insufficient
+Display vs Email,0.0278,0.393,248,insufficient

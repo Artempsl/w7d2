@@ -1,0 +1,51 @@
+metric,metric_label,group_a,group_b,mean_a,mean_b,difference,pct_diff,t_stat,p_value,cohens_d,effect_size,significant
+CPA,Cost Per Acquisition ($),Display,Email,12508.034461,12495.3461,-12.688361,-0.1014,0.413,0.67959,-0.002923,negligible,False
+CPA,Cost Per Acquisition ($),Display,Influencer,12508.034461,12507.17033,-0.864131,-0.0069,0.0282,0.977466,-0.0002,negligible,False
+CPA,Cost Per Acquisition ($),Display,Search,12508.034461,12498.736459,-9.298002,-0.0743,0.3024,0.762341,-0.002136,negligible,False
+CPA,Cost Per Acquisition ($),Display,Social Media,12508.034461,12512.698094,4.663633,0.0373,-0.152,0.879156,0.001076,negligible,False
+CPA,Cost Per Acquisition ($),Email,Influencer,12495.3461,12507.17033,11.824231,0.0946,-0.3863,0.699299,0.002731,negligible,False
+CPA,Cost Per Acquisition ($),Email,Search,12495.3461,12498.736459,3.39036,0.0271,-0.1102,0.912247,0.000779,negligible,False
+CPA,Cost Per Acquisition ($),Email,Social Media,12495.3461,12512.698094,17.351994,0.1389,-0.5654,0.571827,0.004006,negligible,False
+CPA,Cost Per Acquisition ($),Influencer,Search,12507.17033,12498.736459,-8.433871,-0.0674,0.2753,0.783101,-0.001943,negligible,False
+CPA,Cost Per Acquisition ($),Influencer,Social Media,12507.17033,12512.698094,5.527763,0.0442,-0.1809,0.856481,0.001279,negligible,False
+CPA,Cost Per Acquisition ($),Search,Social Media,12498.736459,12512.698094,13.961634,0.1117,-0.4545,0.649458,0.003214,negligible,False
+ROAS,ROAS (Return on Ad Spend),Display,Email,5.006551,4.994295,-0.012256,-0.2448,1.0001,0.317264,-0.007078,negligible,False
+ROAS,ROAS (Return on Ad Spend),Display,Influencer,5.006551,5.011068,0.004517,0.0902,-0.369,0.712141,0.002607,negligible,False
+ROAS,ROAS (Return on Ad Spend),Display,Search,5.006551,5.008357,0.001806,0.0361,-0.1473,0.882856,0.001041,negligible,False
+ROAS,ROAS (Return on Ad Spend),Display,Social Media,5.006551,4.991784,-0.014767,-0.295,1.2043,0.228462,-0.008526,negligible,False
+ROAS,ROAS (Return on Ad Spend),Email,Influencer,4.994295,5.011068,0.016773,0.3358,-1.368,0.171311,0.009671,negligible,False
+ROAS,ROAS (Return on Ad Spend),Email,Search,4.994295,5.008357,0.014062,0.2816,-1.1455,0.252005,0.008099,negligible,False
+ROAS,ROAS (Return on Ad Spend),Email,Social Media,4.994295,4.991784,-0.002512,-0.0503,0.2045,0.837935,-0.001449,negligible,False
+ROAS,ROAS (Return on Ad Spend),Influencer,Search,5.011068,5.008357,-0.002711,-0.0541,0.2211,0.825038,-0.00156,negligible,False
+ROAS,ROAS (Return on Ad Spend),Influencer,Social Media,5.011068,4.991784,-0.019285,-0.3848,1.5719,0.115971,-0.011116,negligible,False
+ROAS,ROAS (Return on Ad Spend),Search,Social Media,5.008357,4.991784,-0.016574,-0.3309,1.3493,0.177245,-0.009543,negligible,False
+Conversion_Rate,Conversion Rate,Display,Email,0.080089,0.079788,-0.0003,-0.3752,1.042,0.297418,-0.007375,negligible,False
+Conversion_Rate,Conversion Rate,Display,Influencer,0.080089,0.080315,0.000226,0.2824,-0.7884,0.43049,0.005569,negligible,False
+Conversion_Rate,Conversion Rate,Display,Search,0.080089,0.080021,-6.8e-05,-0.0844,0.2354,0.813881,-0.001663,negligible,False
+Conversion_Rate,Conversion Rate,Display,Social Media,0.080089,0.080135,4.6e-05,0.0575,-0.1602,0.872741,0.001134,negligible,False
+Conversion_Rate,Conversion Rate,Email,Influencer,0.079788,0.080315,0.000527,0.66,-1.8351,0.066495,0.012973,negligible,False
+Conversion_Rate,Conversion Rate,Email,Search,0.079788,0.080021,0.000233,0.2918,-0.8105,0.417659,0.00573,negligible,False
+Conversion_Rate,Conversion Rate,Email,Social Media,0.079788,0.080135,0.000347,0.4343,-1.204,0.228594,0.00853,negligible,False
+Conversion_Rate,Conversion Rate,Influencer,Search,0.080315,0.080021,-0.000294,-0.3658,1.0279,0.304019,-0.007253,negligible,False
+Conversion_Rate,Conversion Rate,Influencer,Social Media,0.080315,0.080135,-0.00018,-0.2242,0.6288,0.529454,-0.004447,negligible,False
+Conversion_Rate,Conversion Rate,Search,Social Media,0.080021,0.080135,0.000114,0.1421,-0.3966,0.691647,0.002805,negligible,False
+CTR,Click-Through Rate,Display,Email,0.141265,0.139489,-0.001776,-1.2569,1.9195,0.05493,-0.013585,negligible,False
+CTR,Click-Through Rate,Display,Influencer,0.141265,0.1403,-0.000965,-0.6833,1.0404,0.298151,-0.00735,negligible,False
+CTR,Click-Through Rate,Display,Search,0.141265,0.139936,-0.001329,-0.9407,1.4345,0.151432,-0.010134,negligible,False
+CTR,Click-Through Rate,Display,Social Media,0.141265,0.141041,-0.000224,-0.1587,0.2409,0.809637,-0.001705,negligible,False
+CTR,Click-Through Rate,Email,Influencer,0.139489,0.1403,0.00081,0.5809,-0.879,0.379402,0.006214,negligible,False
+CTR,Click-Through Rate,Email,Search,0.139489,0.139936,0.000447,0.3202,-0.4852,0.627529,0.00343,negligible,False
+CTR,Click-Through Rate,Email,Social Media,0.139489,0.141041,0.001551,1.1122,-1.6772,0.093511,0.011883,negligible,False
+CTR,Click-Through Rate,Influencer,Search,0.1403,0.139936,-0.000364,-0.2592,0.3939,0.693639,-0.00278,negligible,False
+CTR,Click-Through Rate,Influencer,Social Media,0.1403,0.141041,0.000741,0.5282,-0.7988,0.424421,0.005649,negligible,False
+CTR,Click-Through Rate,Search,Social Media,0.139936,0.141041,0.001105,0.7894,-1.1925,0.23305,0.008434,negligible,False
+Engagement_Score,Engagement Score,Display,Email,5.505889,5.499624,-0.006266,-0.1138,0.3082,0.757898,-0.002182,negligible,False
+Engagement_Score,Engagement Score,Display,Influencer,5.505889,5.483134,-0.022756,-0.4133,1.1207,0.262416,-0.007917,negligible,False
+Engagement_Score,Engagement Score,Display,Search,5.505889,5.487138,-0.018751,-0.3406,0.9228,0.356111,-0.006519,negligible,False
+Engagement_Score,Engagement Score,Display,Social Media,5.505889,5.497878,-0.008012,-0.1455,0.394,0.69358,-0.002789,negligible,False
+Engagement_Score,Engagement Score,Email,Influencer,5.499624,5.483134,-0.01649,-0.2998,0.8125,0.416502,-0.005744,negligible,False
+Engagement_Score,Engagement Score,Email,Search,5.499624,5.487138,-0.012486,-0.227,0.6147,0.538723,-0.004346,negligible,False
+Engagement_Score,Engagement Score,Email,Social Media,5.499624,5.497878,-0.001746,-0.0317,0.0859,0.931541,-0.000609,negligible,False
+Engagement_Score,Engagement Score,Influencer,Search,5.483134,5.487138,0.004004,0.073,-0.1974,0.843541,0.001393,negligible,False
+Engagement_Score,Engagement Score,Influencer,Social Media,5.483134,5.497878,0.014744,0.2689,-0.7262,0.467699,0.005136,negligible,False
+Engagement_Score,Engagement Score,Search,Social Media,5.487138,5.497878,0.01074,0.1957,-0.5286,0.597083,0.003738,negligible,False

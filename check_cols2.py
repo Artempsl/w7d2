@@ -1,0 +1,11 @@
+import pandas as pd
+t = pd.read_csv('step4_ttest_results.csv')
+f = pd.read_csv('step5_fisher_results.csv')
+print("=== t-test columns ===")
+print(t.columns.tolist())
+print(t[['metric','group_a','group_b','p_value','significant']].head(3).to_string())
+print("\n=== Fisher columns ===")
+print(f.columns.tolist())
+print(f[['Channel_A','Channel_B','p_value','Significant']].head(3).to_string())
+print(f"\nt-test rows: {len(t)}, Fisher rows: {len(f)}")
+print("t-test metrics:", t['metric'].unique().tolist())

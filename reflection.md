@@ -1,0 +1,5 @@
+I completed the full analysis, but since the initial data was almost identical across all channels, the results—despite running all the necessary tests—ended up showing that the difference between channels was not statistically significant. This means that, for now, it makes sense to distribute the budget evenly across all channels.
+
+However, even though the result was inconclusive, I still understood the purpose of the task and realized that with these kinds of statistical methods, it is indeed possible to identify the most important channels for budget allocation. For me, as a marketer, that insight was really valuable.
+
+To communicate this to non-technical stakeholders, I think the best approach would be to create a very simple visual and explain everything in plain, non-technical language—using everyday examples to illustrate why we came to this conclusion.

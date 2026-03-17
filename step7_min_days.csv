@@ -1,0 +1,5 @@
+effect_size_pct,min_days_in_grid,power_at_90d,status_90d
+5,180d,0.606,insufficient
+10,60d,0.994,sufficient
+15,30d,1.0,sufficient
+20,30d,1.0,sufficient

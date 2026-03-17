@@ -1,0 +1,11 @@
+Channel_A,Channel_B,Conversions_A,Total_Clicks_A,Rate_A,Conversions_B,Total_Clicks_B,Rate_B,Difference,Pct_Diff,Odds_Ratio,p_value,Significant,pair,group_a,group_b,significant_bonferroni,p_value_fdr,significant_fdr
+Influencer,Social Media,1771265,22037657,0.080374,1758455,21955724,0.080091,0.000284,0.354,1.003849,0.00053823,True,Influencer vs Social Media,Influencer,Social Media,True,0.00089705,True
+Influencer,Search,1771265,22037657,0.080374,1764235,22032144,0.080076,0.000299,0.3734,1.00406,0.00025943,True,Influencer vs Search,Influencer,Search,True,0.00060266,True
+Influencer,Display,1771265,22037657,0.080374,1763763,22030979,0.080058,0.000316,0.3949,1.004294,0.00011192,True,Influencer vs Display,Influencer,Display,True,0.00048383333333333335,True
+Influencer,Email,1771265,22037657,0.080374,1747009,21897902,0.07978,0.000595,0.7455,1.008106,0.0,True,Influencer vs Email,Influencer,Email,True,0.0,True
+Social Media,Search,1758455,21955724,0.080091,1764235,22032144,0.080076,1.5e-05,0.0193,1.00021,0.85062839,False,Social Media vs Search,Social Media,Search,False,0.85062839,False
+Social Media,Display,1758455,21955724,0.080091,1763763,22030979,0.080058,3.3e-05,0.0408,1.000443,0.68998276,False,Social Media vs Display,Social Media,Display,False,0.85062839,False
+Social Media,Email,1758455,21955724,0.080091,1747009,21897902,0.07978,0.000311,0.3901,1.004241,0.00014515,True,Social Media vs Email,Social Media,Email,True,0.00048383333333333335,True
+Search,Display,1764235,22032144,0.080076,1763763,22030979,0.080058,1.7e-05,0.0215,1.000233,0.83380718,False,Search vs Display,Search,Display,False,0.85062839,False
+Search,Email,1764235,22032144,0.080076,1747009,21897902,0.07978,0.000296,0.3707,1.00403,0.00030133,True,Search vs Email,Search,Email,True,0.00060266,True
+Display,Email,1763763,22030979,0.080058,1747009,21897902,0.07978,0.000279,0.3492,1.003796,0.00066392,True,Display vs Email,Display,Email,True,0.0009484571428571429,True
